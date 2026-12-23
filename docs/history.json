@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-23",
+    "ticker": "NARMADA.NS",
+    "prob": 0.5751942747523342,
+    "entry": 7.840000152587891,
+    "target": 8.232000160217286,
+    "stop_loss": 6.262857164655413,
+    "regime": "NORMAL VOLATILITY"
+  },
+  {
+    "date": "2026-12-23",
+    "ticker": "MARSONS.NS",
+    "prob": 0.5866246655052284,
+    "entry": 131.49000549316406,
+    "target": 138.06450576782228,
+    "stop_loss": 106.11750902448381,
+    "regime": "NORMAL VOLATILITY"
+  },
+  {
     "date": "2026-12-22",
     "ticker": "MARSONS.NS",
     "prob": 0.5579310753855744,
