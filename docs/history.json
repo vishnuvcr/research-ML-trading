@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-28",
+    "ticker": "SHALPAINTS.NS",
+    "prob": 0.541443361713896,
+    "entry": 105.02999877929688,
+    "target": 110.28149871826173,
+    "stop_loss": 89.15464428492955,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
     "date": "2026-12-23",
     "ticker": "NARMADA.NS",
     "prob": 0.5751942747523342,
