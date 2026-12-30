@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-30",
+    "ticker": "JSLL.NS",
+    "prob": 0.5129908833996131,
+    "entry": 221.39999389648438,
+    "target": 232.4699935913086,
+    "stop_loss": 195.64821079799108,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "ONIDA.NS",
+    "prob": 0.5222019394433902,
+    "entry": 16.969999313354492,
+    "target": 17.818499279022216,
+    "stop_loss": 15.099285125732422,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "PATANJALI.NS",
+    "prob": 0.5460832093059255,
+    "entry": 228.4499969482422,
+    "target": 239.8724967956543,
+    "stop_loss": 191.4000015258789,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "CUPID.NS",
+    "prob": 0.5616666552564944,
+    "entry": 292.04998779296875,
+    "target": 306.6524871826172,
+    "stop_loss": 246.58927154541016,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
+    "date": "2026-12-30",
+    "ticker": "TFCILTD.NS",
+    "prob": 0.6131619722575515,
+    "entry": 124.87000274658203,
+    "target": 131.11350288391114,
+    "stop_loss": 108.0625,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
     "date": "2026-12-29",
     "ticker": "ONEPOINT.NS",
     "prob": 0.5202790780211551,
