@@ -1,5 +1,50 @@
 [
   {
+    "date": "2026-12-31",
+    "ticker": "AFIL.NS",
+    "prob": 0.5405629239463298,
+    "entry": 5.849999904632568,
+    "target": 6.142499899864197,
+    "stop_loss": 4.573928543499537,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "MCLOUD.NS",
+    "prob": 0.5745898551559817,
+    "entry": 15.699999809265137,
+    "target": 16.484999799728396,
+    "stop_loss": 13.804642302649361,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "SBC.NS",
+    "prob": 0.5784254268226597,
+    "entry": 58.81999969482422,
+    "target": 61.76099967956543,
+    "stop_loss": 50.61392824990409,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "TFCILTD.NS",
+    "prob": 0.6009779925488504,
+    "entry": 99.9000015258789,
+    "target": 104.89500160217285,
+    "stop_loss": 80.7942840031215,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
+    "date": "2026-12-31",
+    "ticker": "CUPID.NS",
+    "prob": 0.64099920837088,
+    "entry": 198.14999389648438,
+    "target": 208.0574935913086,
+    "stop_loss": 144.58392116001676,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
     "date": "2026-12-30",
     "ticker": "JSLL.NS",
     "prob": 0.5129908833996131,
