@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "ticker": "SBC.NS",
+    "prob": 0.6221252737309194,
+    "entry": 47.060001373291016,
+    "target": 49.413001441955565,
+    "stop_loss": 37.64107322692871,
+    "regime": "LOW VOLATILITY (Risk-On)"
+  },
+  {
     "date": "2026-12-31",
     "ticker": "AFIL.NS",
     "prob": 0.5405629239463298,
